@@ -1,0 +1,47 @@
+type User @table {
+  email: String!
+  displayName: String!
+  createdAt: Timestamp!
+  shippingAddress: String
+  billingAddress: String
+  phoneNumber: String
+}
+
+type Product @table {
+  name: String!
+  material: String!
+  basePrice: Float!
+  createdAt: Timestamp!
+  description: String
+  imageUrl: String
+  availableSizes: [String]
+}
+
+type Order @table {
+  user: User!
+  orderDate: Timestamp!
+  totalAmount: Float!
+  status: String!
+  shippingAddress: String
+  billingAddress: String
+  trackingNumber: String
+}
+
+type EngravingItem @table {
+  order: Order!
+  product: Product!
+  uploadedPhotoUrl: String!
+  quantity: Int!
+  engravingDetails: String!
+  unitPrice: Float!
+  notes: String
+}
+
+type Photo @table {
+  user: User!
+  imageUrl: String!
+  uploadedAt: Timestamp!
+  fileName: String
+  caption: String
+  isPublic: Boolean
+}

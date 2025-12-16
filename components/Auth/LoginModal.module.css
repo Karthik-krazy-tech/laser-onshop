@@ -1,0 +1,104 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #ffffff;
+  width: 380px;
+  padding: 28px;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f2f2a;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.modal input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.modal input:focus {
+  outline: none;
+  border-color: #1b4d3e;
+}
+
+.primaryBtn {
+  width: 100%;
+  padding: 11px;
+  background: #0f2f2a;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.primaryBtn:hover {
+  background: #1b4d3e;
+}
+
+.divider {
+  text-align: center;
+  margin: 16px 0;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.googleBtn {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.googleBtn:hover {
+  background: #f9fafb;
+}
+
+.footerText {
+  margin-top: 14px;
+  font-size: 13px;
+  text-align: center;
+  color: #6b7280;
+}
+
+.footerText span {
+  color: #0f2f2a;
+  font-weight: 600;
+  cursor: pointer;
+}
